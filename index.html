@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Рауан Абулханов — разработчик сайтов из Актау</title>
+<meta name="description" content="Рауан Абулханов — делаю сайты для бизнеса в Актау. Портфолио, проекты, контакты.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🌊%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e4dfd5;--ink:#26221e;--mute:#857d72;--line:rgba(38,34,30,.18);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:60px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Manrope,system-ui,sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.09;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:30;display:flex;justify-content:space-between;padding:20px 4vw;font-size:15px;font-weight:500;background:linear-gradient(var(--bg),transparent)}
+nav div{display:flex;gap:26px}
+.ln{display:block;overflow:hidden}
+.ln>span{display:block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.ln.on>span{transform:none}
+.hero{min-height:88svh;padding:0 4vw 4vh;display:flex;flex-direction:column;justify-content:flex-end}
+.hero h1{font-weight:800;font-size:clamp(52px,15.5vw,230px);line-height:.88;letter-spacing:-.045em;padding-bottom:.04em}
+.meta{display:flex;justify-content:space-between;gap:20px;margin-top:28px;border-top:1px solid var(--line);padding-top:18px;color:var(--mute);font-size:15px}
+.stack{height:420vh;position:relative}
+.sticky{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden}
+.card{position:absolute;width:min(72vw,400px);aspect-ratio:3/4;border-radius:6px;background-size:cover;background-position:center;box-shadow:0 30px 60px -20px rgba(38,34,30,.45);will-change:transform}
+.cnt{position:absolute;left:4vw;bottom:5vh;font-weight:800;font-size:clamp(28px,5vw,64px);letter-spacing:-.04em;line-height:1}
+.cnt small{color:var(--mute);font-weight:500;font-size:.4em;letter-spacing:0}
+.cap{position:absolute;right:4vw;bottom:5vh;color:var(--mute);font-size:14px}
+section.blk{padding:16vh 4vw}
+.lbl{color:var(--mute);font-size:14px;margin-bottom:34px}
+.big{font-weight:500;font-size:clamp(28px,5.4vw,76px);line-height:1.08;letter-spacing:-.035em;max-width:16em}
+.big i{font-style:normal;display:inline-block;margin-right:.26em;opacity:.18}
+.facts{margin-top:9vh;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);font-size:19px;font-weight:500}
+.facts span{color:var(--mute);font-weight:400;font-size:16px;text-align:right}
+.works{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:30px 4vw;margin:0 -4vw;border-bottom:1px solid var(--line);position:relative;overflow:hidden;z-index:0;transition:color .4s}
+.row::before{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .5s cubic-bezier(.16,1,.3,1);z-index:-1}
+.row:hover::before,.row:focus-visible::before{transform:none}
+.row:hover,.row:focus-visible{color:var(--bg)}
+.row h3{font-weight:800;font-size:clamp(28px,5.4vw,76px);letter-spacing:-.04em;line-height:1;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.row:hover h3{transform:translateX(18px)}
+.row small{font-size:15px;opacity:.65;text-align:right}
+.contact{padding:14vh 4vw 8vh}
+.mag{display:block;font-weight:800;font-size:clamp(40px,10vw,150px);letter-spacing:-.045em;line-height:1;padding:.06em 0;width:max-content;max-width:100%;transition:transform .3s}
+.arr{display:inline-block;transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.mag:hover .arr{transform:translate(.12em,-.12em)}
+footer{padding:0 4vw 5vh;color:var(--mute);font-size:14px;display:flex;justify-content:space-between}
+#cur{position:fixed;left:0;top:0;width:12px;height:12px;border-radius:50%;background:var(--ink);pointer-events:none;z-index:50;margin:-6px 0 0 -6px;display:none;transition:width .25s,height .25s,margin .25s,background .25s}
+#cur.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(38,34,30,.12);border:1px solid var(--ink)}
+@media(hover:hover) and (pointer:fine){#cur{display:block}}
+@media(max-width:700px){.facts div{flex-direction:column;gap:4px}.facts span{text-align:left}.row small{display:none}.cap{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.ln>span{transform:none}.big i{opacity:1}}
+</style>
+</head>
+<body>
+<div id="cur"></div>
+<nav><a href="#top">rauan.web</a><div><a href="#about">обо мне</a><a href="#works">работы</a><a href="#contact">контакты</a></div></nav>
+
+<header class="hero" id="top">
+  <h1><span class="ln"><span>Рауан</span></span><span class="ln"><span>Абулханов</span></span></h1>
+  <div class="meta"><span>разработчик сайтов</span><span>Актау, Казахстан</span></div>
+</header>
+
+<div class="stack" id="st"><div class="sticky">
+  <div class="card" style="background-image:url(a.jpg);background-position:center 70%"></div>
+  <div class="card" style="background-image:url(b.jpg)"></div>
+  <div class="card" style="background-image:url(c.jpg)"></div>
+  <div class="card" style="background-image:url(d.jpg)"></div>
+  <div class="cnt" id="cnt">1<small> / 4</small></div>
+  <div class="cap">листай вниз</div>
+</div></div>
+
+<section class="blk" id="about">
+  <p class="lbl">Обо мне</p>
+  <p class="big" id="fill">Делаю сайты для бизнеса и веду блог о работе, учёбе и жизни.</p>
+  <div class="facts">
+    <div>Родился в Актау<span>у Каспийского моря</span></div>
+    <div>Шахматы<span>3 разряд</span></div>
+    <div>Кикбоксинг<span>3 года</span></div>
+    <div>Лезгинка<span>5 лет</span></div>
+    <div>English<span>B1 → B2</span></div>
+  </div>
+</section>
+
+<section class="blk" id="works" style="padding-top:0">
+  <p class="lbl">Работы</p>
+  <div class="works">
+    <a class="row" href="https://poplateutepia.vercel.app" target="_blank" rel="noopener"><h3>Poplate &amp; Utepia</h3><small>кафе</small></a>
+    <a class="row" href="https://monabeautyhome.vercel.app" target="_blank" rel="noopener"><h3>Mona Beauty Home</h3><small>салон красоты</small></a>
+    <a class="row" href="https://veration-auto.vercel.app" target="_blank" rel="noopener"><h3>Veraton Auto</h3><small>автосервис</small></a>
+    <a class="row" href="https://k7group.vercel.app" target="_blank" rel="noopener"><h3>K7 Group</h3><small>строительная компания</small></a>
+    <a class="row" href="https://cba2026.vercel.app" target="_blank" rel="noopener"><h3>Energy Forum</h3><small>деловой форум</small></a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <p class="lbl">Нужен сайт? Напишите</p>
+  <a class="mag" href="https://wa.me/77783464653" target="_blank" rel="noopener">WhatsApp <span class="arr">↗</span></a>
+  <a class="mag" href="https://www.instagram.com/rauan.web" target="_blank" rel="noopener">Instagram <span class="arr">↗</span></a>
+</section>
+<footer><span>© 2026 Рауан Абулханов</span><a href="#top">наверх</a></footer>
+
+<script>
+const $=s=>document.querySelector(s),clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),ease=t=>1-Math.pow(1-t,3);
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+setTimeout(()=>document.querySelectorAll('.hero .ln').forEach((l,i)=>setTimeout(()=>l.classList.add('on'),i*160)),150);
+// words for scroll-scrubbed text
+const fill=$('#fill');fill.innerHTML=fill.textContent.split(' ').map(w=>`<i>${w}</i>`).join('');
+const words=[...fill.children];
+// stacked cards
+const st=$('#st'),cards=[...st.querySelectorAll('.card')],cnt=$('#cnt'),n=cards.length;
+function tick(){
+  const r=st.getBoundingClientRect(),P=clamp(-r.top/(r.height-innerHeight),0,1),S=P*(n-1)+.0001;
+  const s=cards.map((_,i)=>i?ease(clamp(S-(i-1),0,1)):1);
+  cards.forEach((c,i)=>{
+    let depth=0;for(let j=i+1;j<n;j++)depth+=s[j];
+    const e=s[i],side=i%2?1:-1;
+    const y=(1-e)*innerHeight*1.05-depth*innerHeight*.025;
+    const rot=side*(2.5+(1-e)*10)*(i?1:.4);
+    c.style.transform=`translateY(${y}px) rotate(${rot}deg) scale(${1-depth*.05})`;
+    c.style.zIndex=i;
+  });
+  const cur=clamp(Math.floor(S+.5)+1,1,n);cnt.firstChild.textContent=cur;
+  // text fill
+  const f=fill.getBoundingClientRect(),p=clamp((innerHeight*.9-f.top)/(f.height+innerHeight*.4),0,1);
+  words.forEach((w,i)=>w.style.opacity=.18+.82*clamp(p*words.length*1.25-i,0,1));
+}
+if(!rm){addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick)}tick();
+// cursor + magnetic
+const cur=$('#cur');
+addEventListener('pointermove',e=>{cur.style.transform=`translate(${e.clientX}px,${e.clientY}px)`});
+document.querySelectorAll('a').forEach(a=>{a.addEventListener('pointerenter',()=>cur.classList.add('big'));a.addEventListener('pointerleave',()=>{cur.classList.remove('big');if(a.classList.contains('mag'))a.style.transform=''})});
+document.querySelectorAll('.mag').forEach(a=>a.addEventListener('pointermove',e=>{if(rm)return;const r=a.getBoundingClientRect();a.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.12}px,${(e.clientY-r.top-r.height/2)*.2}px)`}));
+</script>
+</body>
+</html>
